@@ -1,0 +1,48 @@
+# MagnifAI paper configuration (training run "MagnifAI_DDPM_try3"; the paper uses the checkpoint at 40,000 iterations).
+# Identical to the paper config except: data.path / n_train / n_test made explicit, training stops at 40,000 iterations
+# (the paper run continued to 265,000; checkpoints are independent of later iterations), and sampling covers all
+# 1,000 test images in one run (the paper ran three ranges: 0-200, 200-600, 600-1000).
+training:
+  batch_size: 100
+  n_epochs: 500000
+  n_iters: 40000
+  snapshot_freq: 5000
+  snapshot_sampling: True
+
+sampling:
+  sample_size: 100        # samples per test image
+  batch_size: 100
+  n_steps: 100            # output times of the ODE solver (RK45 chooses its own steps)
+  ckpt_id: 40000
+  control_id_start: 0     # test images [start, end); end null = all
+  control_id_end: null
+
+data:
+  dataset: "magnifAI"
+  path: null              # folder with crop400x.npy and crop100x_128.npy (or pass --data_dir)
+  n_train: 24000          # rows [0, 24000) train
+  n_test: 1000            # rows [24000, 25000) test
+  image_size: 128
+  channels: 4
+  meas_channels: 4
+  num_workers: 8
+  control_id: -1          # test image sampled at every snapshot
+
+model:
+  ema: true
+  ema_rate: 0.999
+  type: "ddpm"            # ADM U-Net (models/unet.py); channel_mult (1, 1, 2, 3, 4) for 128 x 128
+  attention_resolutions: "16"
+  num_channels: 128
+  num_res_blocks: 2
+  num_heads: 1
+  num_heads_upsample: -1
+  use_scale_shift_norm: true
+
+optim:
+  weight_decay: 0.000
+  optimizer: "AdamW"
+  lr: 0.0001
+  beta1: 0.9
+  amsgrad: false
+  eps: 0.00000001

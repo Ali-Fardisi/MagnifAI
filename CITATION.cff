@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "MagnifAI: probabilistic inference of high-magnification single-cell images with conditional flow matching"
+type: software
+license: MIT
+doi: 10.5281/zenodo.XXXXXXX   # placeholder: Zenodo DOI of the release
+authors:
+  - family-names: Fardisi
+    given-names: Ali
+  - family-names: Saadawy
+    given-names: Ahmed
+  - family-names: Tessone
+    given-names: Dean
+  - family-names: Shishido
+    given-names: Stephanie N.
+  - family-names: Naghdloo
+    given-names: Amin
+  - family-names: Aminy
+    given-names: Mehrnegar
+  - family-names: Kuhn
+    given-names: Peter
+  - family-names: Oberai
+    given-names: Assad A.
+preferred-citation:
+  type: article
+  title: "Probabilistic inference of high-magnification single-cell images for liquid biopsy microscopy with generative conditional flow matching"
+  journal: "Cell Reports Methods"
+  status: submitted
+  authors:
+    - family-names: Fardisi
+      given-names: Ali
+    - family-names: Saadawy
+      given-names: Ahmed
+    - family-names: Tessone
+      given-names: Dean
+    - family-names: Shishido
+      given-names: Stephanie N.
+    - family-names: Naghdloo
+      given-names: Amin
+    - family-names: Aminy
+      given-names: Mehrnegar
+    - family-names: Kuhn
+      given-names: Peter
+    - family-names: Oberai
+      given-names: Assad A.

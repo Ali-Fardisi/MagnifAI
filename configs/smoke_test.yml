@@ -1,0 +1,45 @@
+# Tiny configuration for tests/smoke_test.sh only (32 x 32 synthetic images, small U-Net, CPU in a few minutes).
+training:
+  batch_size: 4
+  n_epochs: 500000
+  n_iters: 200
+  snapshot_freq: 100
+  snapshot_sampling: True
+
+sampling:
+  sample_size: 4
+  batch_size: 2
+  n_steps: 10
+  ckpt_id: 200
+  control_id_start: 0
+  control_id_end: 2
+
+data:
+  dataset: "magnifAI"
+  path: null
+  n_train: 16
+  n_test: 4
+  image_size: 32
+  channels: 4
+  meas_channels: 4
+  num_workers: 0
+  control_id: -1
+
+model:
+  ema: true
+  ema_rate: 0.999
+  type: "ddpm"
+  attention_resolutions: "16"
+  num_channels: 32
+  num_res_blocks: 1
+  num_heads: 1
+  num_heads_upsample: -1
+  use_scale_shift_norm: true
+
+optim:
+  weight_decay: 0.000
+  optimizer: "AdamW"
+  lr: 0.0001
+  beta1: 0.9
+  amsgrad: false
+  eps: 0.00000001

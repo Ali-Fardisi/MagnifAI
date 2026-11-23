@@ -1,0 +1,23 @@
+# Environment for training, sampling and the analysis scripts. Versions of the paper model's training environment
+# (Python 3.12, PyTorch 2.4.1, CUDA 11.8); scikit-image and pandas for analysis/ (checked to give the paper's metrics).
+# conda env create -f environment.yml   (or: mamba env create -f environment.yml)
+# CPU only (e.g. the smoke test): replace "pytorch-cuda=11.8" with "cpuonly".
+name: magnifai
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.12.3
+  - pytorch=2.4.1
+  - torchvision=0.19.1
+  - pytorch-cuda=11.8
+  - numpy=2.1.1
+  - scipy=1.14.1
+  - pyyaml=6.0.2
+  - tqdm=4.67.1
+  - matplotlib=3.9.2
+  - tensorboard=2.19.0
+  - h5py=3.14.0
+  - scikit-image=0.25.2
+  - pandas=2.3.1
