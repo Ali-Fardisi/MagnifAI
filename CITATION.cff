@@ -3,7 +3,9 @@ message: "If you use this software, please cite the article below."
 title: "MagnifAI: probabilistic inference of high-magnification single-cell images with conditional flow matching"
 type: software
 license: MIT
-doi: 10.5281/zenodo.XXXXXXX   # placeholder: Zenodo DOI of the release
+version: 1.0.0
+doi: 10.5281/zenodo.24796031
+repository-code: "https://github.com/Ali-Fardisi/MagnifAI"
 authors:
   - family-names: Fardisi
     given-names: Ali

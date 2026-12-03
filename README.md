@@ -59,7 +59,8 @@ BloodPAC Data Commons (BloodPAC Portal Dataset ID BPPDS-0000009), together with 
 
 ## Pretrained weights
 
-The weights are released on Zenodo (DOI to be added), not in this repository:
+The weights are released on Zenodo, together with an archived copy of this code (release v1.0.0):
+[doi:10.5281/zenodo.24796031](https://doi.org/10.5281/zenodo.24796031). They are not in this repository.
 
 | File | Model |
 |---|---|
@@ -177,7 +178,8 @@ parameters).
 
 ## Citation
 
-See `CITATION.cff`. Please cite the article (reference to be updated on publication).
+See `CITATION.cff`. Please cite the article (reference to be updated on publication). The code and weights can be
+cited with their Zenodo DOI, [10.5281/zenodo.24796031](https://doi.org/10.5281/zenodo.24796031).
 
 ## License and acknowledgments
 
