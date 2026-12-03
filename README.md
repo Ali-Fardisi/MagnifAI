@@ -53,9 +53,9 @@ Intensities are divided by 65535; no other normalization is applied. The split i
 0–23,999 are the training set and rows 24,000–24,999 the test set (`data.n_train`, `data.n_test` in the config).
 The split is by image pair, not by patient.
 
-The images are de-identified patient data and are not part of this repository. They will be available from the
-BloodPAC Data Commons (accession number to be added), together with `test_ids_659.txt`, the list of the 659 test
-images analyzed in the paper (see Evaluation).
+The images are de-identified patient data and are not part of this repository. They are available from the
+BloodPAC Data Commons (BloodPAC Portal Dataset ID BPPDS-0000009), together with `test_ids_659.txt`, the list of the
+659 test images analyzed in the paper (see Evaluation).
 
 ## Pretrained weights
 
@@ -140,8 +140,8 @@ python analysis/evaluate.py --data-dir /path/to/data --stats results/sample_stat
 ```
 
 `--test-ids` is a text file of 0-based test rows (one per line) to evaluate; by default all 1,000 test images are
-used. The paper reports the 659 test images kept after a manual quality check of the HT and HC images; they are
-listed in `test_ids_659.txt`, which comes with the dataset
+used. The paper reports the 659 test images kept after a manual quality check of the HC images; they are listed
+in `test_ids_659.txt`, which comes with the dataset
 (`IDS=/path/to/data/test_ids_659.txt bash scripts/evaluate.sh ...`).
 
 | Output | Content |
