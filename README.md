@@ -1,7 +1,7 @@
 # MagnifAI
 
 Code for *Probabilistic inference of high-magnification single-cell images for liquid biopsy microscopy with
-generative conditional flow matching* (Fardisi et al., submitted to Cell Reports Methods).
+generative conditional flow matching* (Fardisi et al., submitted).
 
 MagnifAI learns the conditional distribution p(HC | HT) of high-magnification, human-customized (HC, 400×) images
 of single cells given the high-throughput (HT, 100×) whole-slide scan of the same cell. Images have four

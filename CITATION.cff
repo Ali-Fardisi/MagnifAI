@@ -26,7 +26,6 @@ authors:
 preferred-citation:
   type: article
   title: "Probabilistic inference of high-magnification single-cell images for liquid biopsy microscopy with generative conditional flow matching"
-  journal: "Cell Reports Methods"
   status: submitted
   authors:
     - family-names: Fardisi
